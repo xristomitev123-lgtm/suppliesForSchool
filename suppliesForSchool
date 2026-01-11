@@ -1,0 +1,10 @@
+function discount(penPackages, markerPackages, litPrep, percent) {
+    let pricePerPenPack = penPackages * 5.80;
+    let pricePerMarkPack = markerPackages * 7.20;
+    let pricePerLitPrep = litPrep * 1.20;
+    let price = pricePerPenPack + pricePerMarkPack + pricePerLitPrep;
+    let overallPriceDisc = price - (price * percent / 100); 
+    console.log(overallPriceDisc);
+}
+
+discount(2, 3, 4, 25)
